@@ -97,3 +97,31 @@ Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán
 | **[Nombre del proyecto]** | Descripción técnica en una línea. | `Tech` · `Tech` · `Tech` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
 -->
 
+---
+
+## Métricas de GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=CesarMauriciof&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=8B949E&locale=es" alt="Estadísticas de GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CesarMauriciof&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&locale=es" alt="Lenguajes más usados" />
+
+</div>
+
+---
+
+## Contacto
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/[TU_LINKEDIN])
+[![Correo](https://img.shields.io/badge/Correo-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:florexmauricio15@gmail.com)
+[![Portafolio](https://img.shields.io/badge/Portafolio-0D1117?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://[TU_PORTAFOLIO])
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=120&section=footer" width="100%" alt="Pie de página" />
+
+</div>
