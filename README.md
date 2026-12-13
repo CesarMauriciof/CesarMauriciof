@@ -10,6 +10,8 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=120&section=header" width="100%" alt="Ola decorativa" />
+
 <img src="assets/banner-cat.gif" width="100%" alt="Cesar Mauricio" />
 
 **Estudiante de Ingeniería de Sistemas · Fundación Universitaria de Popayán**
@@ -142,6 +144,6 @@ Popayán, Cauca · Colombia
 
 <div align="center">
 
-<img src="assets/footer-wave.gif" width="100%" alt="Pie de página" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=120&section=footer" width="100%" alt="Pie de página" />
 
 </div>
