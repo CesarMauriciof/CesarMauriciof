@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=200&section=header&text=Cesar%20Mauricio&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=Ingenier%C3%ADa%20de%20Sistemas%20%C2%B7%20Desarrollo%20de%20software%20%C2%B7%20Arquitectura%20web&descSize=16&descColor=C9D1D9&descAlignY=62" width="100%" alt="Banner de perfil" />
+<img src="assets/banner.gif" width="100%" alt="Cesar Mauricio" />
 
 **Estudiante de Ingeniería de Sistemas · Fundación Universitaria de Popayán**
 
@@ -21,8 +21,6 @@
 ---
 
 ## Sobre mí
-
-<img src="assets/hollow-knight.svg" alt="El Caballero" width="96" align="right" />
 
 Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán (FUP), orientado al desarrollo de software, la arquitectura web y la resolución de problemas técnicos. Trabajo con un enfoque práctico: entender el problema, diseñar una solución simple y construir código limpio, legible y escalable. Me interesa el diseño de sistemas mantenibles, las buenas prácticas de ingeniería y el aprendizaje continuo aplicado a proyectos reales.
 
