@@ -1,11 +1,8 @@
 <!--
   PERFIL DE GITHUB
   ---------------------------------------------------------------------------
-  Datos configurados: Cesar Mauricio (@CesarMauriciof), correo y proyectos.
-
-  Para completar el perfil:
-    - Descomenta los badges de LinkedIn y portafolio en la sección Contacto.
-    - Reemplaza TU_SLUG y TU_DOMINIO cuando estén publicados.
+  Datos configurados: Cesar Mauricio (@CesarMauriciof), correo, LinkedIn y proyectos.
+  Pendiente: portafolio (agregar su badge en Contacto cuando esté publicado).
 
   Cada bloque de badges está delimitado por comentarios para agregar o
   quitar tecnologías sin romper la alineación del documento.
@@ -24,6 +21,8 @@
 ---
 
 ## Sobre mí
+
+<img src="assets/hollow-knight.svg" alt="El Caballero" width="96" align="right" />
 
 Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán (FUP), orientado al desarrollo de software, la arquitectura web y la resolución de problemas técnicos. Trabajo con un enfoque práctico: entender el problema, diseñar una solución simple y construir código limpio, legible y escalable. Me interesa el diseño de sistemas mantenibles, las buenas prácticas de ingeniería y el aprendizaje continuo aplicado a proyectos reales.
 
@@ -135,15 +134,11 @@ Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/mauricio-florez-bb263930a)
 [![Correo](https://img.shields.io/badge/Correo-florexmauricio15%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:florexmauricio15@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-CesarMauriciof-0D1117?style=flat-square&logo=github&logoColor=58A6FF)](https://github.com/CesarMauriciof)
 
 Popayán, Cauca · Colombia
-
-<!-- LinkedIn y portafolio: descomenta y ajusta cuando estén publicados.
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/TU_SLUG)
-[![Portafolio](https://img.shields.io/badge/Portafolio-0D1117?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://TU_DOMINIO)
--->
 
 </div>
 
