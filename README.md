@@ -87,14 +87,17 @@ Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán
 
 ## Proyectos Destacados
 
-| Proyecto | Descripción | Stack | Enlace |
+| Proyecto | Descripción | Stack | Enlaces |
 | :--- | :--- | :--- | :---: |
-| **[Nombre del proyecto]** | API REST con autenticación, validación de datos y documentación interactiva. | `Python` · `FastAPI` · `SQLite` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
-| **[Nombre del proyecto]** | Aplicación web con renderizado del lado del servidor y arquitectura modular. | `Python` · `Flask` · `HTML/CSS` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
-| **[Nombre del proyecto]** | Herramienta de automatización y procesamiento de datos ejecutada en Linux. | `Python` · `Bash` · `SQL` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
+| **Calidad del Agua en el Cauca** | Observatorio del IRCA 2007–2025 en los 42 municipios del Cauca, con pipeline reproducible y pronóstico. | `Python` · `Streamlit` · `scikit-learn` | [Repo](https://github.com/CesarMauriciof/dashboard-analisis-agua-cauca) · [Demo](https://agua-cauca.streamlit.app/) |
+| **Detección de Pico y Placa** | Visión computacional que lee placas con una CNN propia y consulta las reglas de Popayán vía tool calling. | `Python` · `OpenCV` · `TensorFlow` | [Repo](https://github.com/CesarMauriciof/deteccion-pico-placa-popayan) |
+| **Concesionario WebApp** | Gestión multisede de inventario, ventas, pagos y garantías con arquitectura en capas. | `C#` · `.NET 9` · `Blazor` | [Repo](https://github.com/CesarMauriciof/concesionarioWebApp) |
+| **MielAbejas** | Sitio comercial de apicultura con rutas, componentes y estilos avanzados. | `Angular 17` · `TypeScript` · `SCSS` | [Repo](https://github.com/CesarMauriciof/miel_abejas) |
+| **Predicción del Precio de la Gasolina** | Pipeline de ML end-to-end con ingeniería de variables y validación cruzada. | `Python` · `scikit-learn` · `Streamlit` | [Repo](https://github.com/CesarMauriciof/app-prediccion-gasolina) · [Demo](https://app-prediccion-gasolina-7yyovbwlhwvzu2tfjrltcd.streamlit.app/) |
+| **Drum Web** | Batería jazz en primera persona con síntesis de audio nativa y latencia cero. | `JavaScript` · `Web Audio API` · `Canvas` | [Repo](https://github.com/CesarMauriciof/drum-web) · [Demo](https://drum-web-two.vercel.app) |
 
 <!-- Plantilla para agregar una fila:
-| **[Nombre del proyecto]** | Descripción técnica en una línea. | `Tech` · `Tech` · `Tech` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
+| **Nombre del proyecto** | Descripción técnica en una línea. | `Tech` · `Tech` · `Tech` | [Repo](https://github.com/CesarMauriciof/repositorio) |
 -->
 
 ---
