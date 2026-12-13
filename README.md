@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="assets/banner.gif" width="100%" alt="Cesar Mauricio" />
+<img src="assets/banner-cat.gif" width="100%" alt="Cesar Mauricio" />
 
 **Estudiante de Ingeniería de Sistemas · Fundación Universitaria de Popayán**
 
