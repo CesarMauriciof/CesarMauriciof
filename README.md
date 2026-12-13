@@ -83,3 +83,17 @@ Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán
 ![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=58A6FF)
 -->
 
+---
+
+## Proyectos Destacados
+
+| Proyecto | Descripción | Stack | Enlace |
+| :--- | :--- | :--- | :---: |
+| **[Nombre del proyecto]** | API REST con autenticación, validación de datos y documentación interactiva. | `Python` · `FastAPI` · `SQLite` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
+| **[Nombre del proyecto]** | Aplicación web con renderizado del lado del servidor y arquitectura modular. | `Python` · `Flask` · `HTML/CSS` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
+| **[Nombre del proyecto]** | Herramienta de automatización y procesamiento de datos ejecutada en Linux. | `Python` · `Bash` · `SQL` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
+
+<!-- Plantilla para agregar una fila:
+| **[Nombre del proyecto]** | Descripción técnica en una línea. | `Tech` · `Tech` · `Tech` | [Repositorio](https://github.com/CesarMauriciof/[REPO]) |
+-->
+
