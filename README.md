@@ -28,3 +28,58 @@
 
 Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán (FUP), orientado al desarrollo de software, la arquitectura web y la resolución de problemas técnicos. Trabajo con un enfoque práctico: entender el problema, diseñar una solución simple y construir código limpio, legible y escalable. Me interesa el diseño de sistemas mantenibles, las buenas prácticas de ingeniería y el aprendizaje continuo aplicado a proyectos reales.
 
+---
+
+## Stack Tecnológico
+
+<!-- LENGUAJES -->
+**Lenguajes**
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=58A6FF)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=58A6FF)
+<!-- Para agregar: TypeScript, Java, C#, PHP, Go
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=58A6FF)
+![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=58A6FF)
+-->
+
+<br />
+
+<!-- FRAMEWORKS Y BACKEND -->
+**Frameworks / Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=58A6FF)
+![Flask](https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=58A6FF)
+<!-- Para agregar: Node.js, Django, Express, Nginx
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=58A6FF)
+![Django](https://img.shields.io/badge/Django-0D1117?style=flat-square&logo=django&logoColor=58A6FF)
+-->
+
+<br />
+
+<!-- BASES DE DATOS -->
+**Bases de Datos**
+
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=58A6FF)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logoColor=58A6FF)
+<!-- Para agregar: PostgreSQL, MySQL, MongoDB
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=58A6FF)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=58A6FF)
+-->
+
+<br />
+
+<!-- HERRAMIENTAS Y SISTEMAS OPERATIVOS -->
+**Herramientas / SO**
+
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=58A6FF)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=58A6FF)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=58A6FF)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=flat-square&logo=gnubash&logoColor=58A6FF)
+![VS Code](https://img.shields.io/badge/VS%20Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=58A6FF)
+<!-- Para agregar: Docker, Postman, GitHub Actions
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=58A6FF)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=58A6FF)
+-->
+
