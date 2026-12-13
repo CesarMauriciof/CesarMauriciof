@@ -1,12 +1,11 @@
 <!--
   PERFIL DE GITHUB
   ---------------------------------------------------------------------------
-  Datos ya configurados: Cesar Mauricio (@CesarMauriciof) y el correo de contacto.
+  Datos configurados: Cesar Mauricio (@CesarMauriciof), correo y proyectos.
 
-  Marcadores pendientes de reemplazar:
-    [TU_LINKEDIN]              Slug de tu perfil de LinkedIn.
-    [TU_PORTAFOLIO]            Dominio de tu portafolio, sin https://.
-    [REPO]                     Nombre real de cada repositorio en la tabla.
+  Para completar el perfil:
+    - Descomenta los badges de LinkedIn y portafolio en la sección Contacto.
+    - Reemplaza TU_SLUG y TU_DOMINIO cuando estén publicados.
 
   Cada bloque de badges está delimitado por comentarios para agregar o
   quitar tecnologías sin romper la alineación del documento.
@@ -136,9 +135,15 @@ Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/[TU_LINKEDIN])
-[![Correo](https://img.shields.io/badge/Correo-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:florexmauricio15@gmail.com)
-[![Portafolio](https://img.shields.io/badge/Portafolio-0D1117?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://[TU_PORTAFOLIO])
+[![Correo](https://img.shields.io/badge/Correo-florexmauricio15%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:florexmauricio15@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-CesarMauriciof-0D1117?style=flat-square&logo=github&logoColor=58A6FF)](https://github.com/CesarMauriciof)
+
+Popayán, Cauca · Colombia
+
+<!-- LinkedIn y portafolio: descomenta y ajusta cuando estén publicados.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/TU_SLUG)
+[![Portafolio](https://img.shields.io/badge/Portafolio-0D1117?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://TU_DOMINIO)
+-->
 
 </div>
 
