@@ -142,6 +142,6 @@ Popayán, Cauca · Colombia
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=120&section=footer" width="100%" alt="Pie de página" />
+<img src="assets/footer-wave.gif" width="100%" alt="Pie de página" />
 
 </div>
