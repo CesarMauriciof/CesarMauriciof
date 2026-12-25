@@ -24,7 +24,7 @@
 
 ## Sobre mí
 
-Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán (FUP), orientado al desarrollo de software, la arquitectura web y la resolución de problemas técnicos. Trabajo con un enfoque práctico: entender el problema, diseñar una solución simple y construir código limpio, legible y escalable. Me interesa el diseño de sistemas mantenibles, las buenas prácticas de ingeniería y el aprendizaje continuo aplicado a proyectos reales.
+Estudiante de Ingeniería de Sistemas en la Fundación Universitaria de Popayán (FUP), me oriento hacia el desarrollo de software, la cibersiguridad y en el aprendizaje de IA. Trabajo con un enfoque práctico: entender el problema, diseñar una solución simple y construir código limpio, legible y escalable. Me interesa el diseño de sistemas mantenibles, las buenas prácticas de ingeniería y el aprendizaje continuo aplicado a proyectos reales.
 
 ---
 
